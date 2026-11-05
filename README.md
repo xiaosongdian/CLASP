@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-📄 <a href="https://aclanthology.org/2026.emnlp-main.1426/">Paper</a> | 🗂️ <a href="https://huggingface.co/datasets/Lions12138/BlueTrack/tree/main">BlueTrack Dataset</a>
+📄 <a href="https://aclanthology.org/2026.emnlp-main.1426/">Paper</a> | 🗂️ <a href="https://huggingface.co/datasets/Lions12138/BlueTrack">BlueTrack Dataset</a>
 </p>
 
 
@@ -107,7 +107,7 @@ Clasp_git/
 
 ### Download
 You can download the BlueTrack dataset from the following link:
-- 🔗 [BlueTrack Download](https://huggingface.co/datasets/Lions12138/BlueTrack/tree/main)
+- 🔗 [BlueTrack Download](https://huggingface.co/datasets/Lions12138/BlueTrack)
 
 BlueTrack is a large-scale Bluesky dataset that covers:
 - **Long-horizon behaviors**: Multi-window temporal sequences
