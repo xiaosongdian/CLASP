@@ -8,13 +8,17 @@
 </p>
  
 <p align="center">
+    <a href="https://aclanthology.org/2026.emnlp-main.1426/"><img src="https://img.shields.io/badge/EMNLP_2026-Accepted-b31b1b" alt="EMNLP 2026" /></a>
   <img src="https://img.shields.io/badge/Python-3.8+-blue" />
   <img src="https://img.shields.io/badge/vLLM-Inference-green" />
-  <img src="https://img.shields.io/badge/Transformers-4.30+-orange" />
   <img src="https://img.shields.io/badge/License-Apache-yellow" />
 </p>
 
----
+<p align="center">
+📄 <a href="https://aclanthology.org/2026.emnlp-main.1426/">Paper</a> | 🗂️ <a href="https://huggingface.co/datasets/Lions12138/BlueTrack/tree/main">BlueTrack Dataset</a>
+</p>
+
+
 
 
 ## What is CLASP? 
@@ -31,6 +35,35 @@ CLASP addresses these challenges through:
 - **Decoupled Dual-Model Design**: Separating persona refinement from action generation
 - **Closed-Loop Alignment**: Continual behavior alignment driven by action prediction discrepancies
 - **Temporal Adaptability**: Capturing evolving user preferences across time windows
+
+## 📄 Citation
+
+This paper has been accepted at **EMNLP 2026** (Budapest, Hungary).
+
+```bibtex
+@inproceedings{li-etal-2026-clasp,
+    title = "{CLASP}: A Closed-Loop Behavior Alignment Framework for Social Media Agent Simulation",
+    author = "Li, Laisong  and
+      Wang, Shanfeng  and
+      Xie, Wei  and
+      Wang, Zhenhua  and
+      Luo, Zhenhao  and
+      Wang, Baosheng",
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Junyi Jessy  and
+      Elliott, Desmond",
+    booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.emnlp-main.1426/",
+    doi = "10.18653/2026.emnlp-main.1426",
+    pages = "32590--32609",
+    ISBN = "979-8-89176-459-0"
+}
+```
 
 
 ## Project Structure
@@ -74,7 +107,7 @@ Clasp_git/
 
 ### Download
 You can download the BlueTrack dataset from the following link:
-- 🔗 [BlueTrack Download](https://anonymous-hf.up.railway.app/a/dwsruwl12j4z/)
+- 🔗 [BlueTrack Download](https://huggingface.co/datasets/Lions12138/BlueTrack/tree/main)
 
 BlueTrack is a large-scale Bluesky dataset that covers:
 - **Long-horizon behaviors**: Multi-window temporal sequences
@@ -252,9 +285,6 @@ OPENAI_BASE_URL = "https://api.openai.com/v1"
 2. **Parallel Prediction**: Enable `ACTION_PREDICTION_PARALLEL` for multi-threaded action prediction
 3. **Multi-Process Evaluation**: Set `DPO_USER_PROCESSES > 1` for parallel user processing
 4. **GPU Acceleration**: Use CUDA for Sentence-Transformer scoring (set `DPO_SCORER_DEVICE = "cuda"`)
-
-
-## Ciation Format
 
 
 
